@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laraib Chouhdary | Plant Breeding, Crop Stress Physiology & Botany</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Scroll-reactive Falling Petals & Lower-Page Water Surface Canvas -->
+  <canvas id="petal-water-canvas" aria-hidden="true"></canvas>
+
+  <!-- Minimalist Sticky Navigation -->
+  <header class="site-nav" id="site-nav">
+    <div class="nav-inner">
+      <a href="#hero" class="brand-mark">
+        <span class="brand-dot"></span>
+        <span>LC<span class="accent">.botany</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#projects">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#timeline">Journey</a>
+        <a href="#skills">Expertise</a>
+        <a href="#honors">Honors</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="rebloom-btn" id="rebloom-btn" title="Re-trigger Brassica napus bloom in header">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+        </svg>
+        <span>Re-Bloom Canola</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION: Brassica napus Blooming Landscape -->
+  <section id="hero" class="hero-section">
+    <canvas id="hero-bloom-canvas" aria-hidden="true"></canvas>
+    <div class="hero-gradient-overlay"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="eyebrow-pill">
+          <span class="pulse-dot"></span>
+          <span>MPhil Botany &bull; University of Agriculture, Faisalabad</span>
+        </div>
+        <h1 class="hero-title">
+          Laraib<br />
+          <span class="mustard-highlight">Chouhdary</span>
+        </h1>
+        <p class="hero-subtitle">
+          Plant Breeding &amp; Crop Stress Physiologist advancing <strong>pod-shattering tolerance</strong> in <em>Brassica napus</em> L., <strong>drought resilience</strong> in <em>Helianthus annuus</em> L., and climate-smart oilseed genetics.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">Explore Research Projects</a>
+          <a href="#publications" class="btn-secondary">Peer-Reviewed Works</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <span class="metric-num">3.83<small>/4.00</small></span>
+            <span class="metric-label">MPhil CGPA (UAF)</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-num">8+</span>
+            <span class="metric-label">Peer-Reviewed Papers</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-num">2</span>
+            <span class="metric-label">Extension Booklets</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-num">5</span>
+            <span class="metric-label">Conference Abstracts</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Botanical Specimen Card -->
+      <div class="hero-card-wrap reveal">
+        <div class="specimen-card">
+          <div class="specimen-header">
+            <span class="specimen-tag">FIELD &amp; MOLECULAR FOCUS</span>
+            <span class="specimen-code">PARB 22-05 &bull; UAF</span>
+          </div>
+          <div class="specimen-visual">
+            <!-- Animated Cruciferous Flower & Silique SVG -->
+            <svg viewBox="0 0 260 220" class="hero-botanical-svg" role="img" aria-label="Brassica napus botanical illustration">
+              <defs>
+                <radialGradient id="petalGrad" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#FFE066"/>
+                  <stop offset="70%" stop-color="#E6B800"/>
+                  <stop offset="100%" stop-color="#C89610"/>
+                </radialGradient>
+                <linearGradient id="stemGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#4A8B62"/>
+                  <stop offset="100%" stop-color="#1E3F2B"/>
+                </linearGradient>
+              </defs>
+              <!-- Main Stem & Siliques -->
+              <path d="M130 210 C128 155, 134 115, 130 62" stroke="url(#stemGrad)" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+              <!-- Developing Silique Pods -->
+              <g class="silique-sway-1">
+                <path d="M130 165 Q95 148 72 118" stroke="#3B7A54" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <path d="M72 118 C67 110, 62 102, 58 94" stroke="#D4A017" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+              </g>
+              <g class="silique-sway-2">
+                <path d="M131 142 Q168 124 192 92" stroke="#3B7A54" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <path d="M192 92 C197 84, 202 76, 205 68" stroke="#D4A017" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+              </g>
+              <!-- Cruciform 4-Petal Blossom -->
+              <g transform="translate(130, 62)" class="crucifer-head">
+                <ellipse cx="0" cy="-26" rx="14" ry="22" fill="url(#petalGrad)" opacity="0.95"/>
+                <ellipse cx="0" cy="26" rx="14" ry="22" fill="url(#petalGrad)" opacity="0.95"/>
+                <ellipse cx="-26" cy="0" rx="22" ry="14" fill="url(#petalGrad)" opacity="0.95"/>
+                <ellipse cx="26" cy="0" rx="22" ry="14" fill="url(#petalGrad)" opacity="0.95"/>
+                <circle cx="0" cy="0" r="8" fill="#1E3F2B"/>
+                <circle cx="-3" cy="-3" r="2" fill="#FFE066"/>
+                <circle cx="3" cy="-3" r="2" fill="#FFE066"/>
+                <circle cx="-3" cy="3" r="2" fill="#FFE066"/>
+                <circle cx="3" cy="3" r="2" fill="#FFE066"/>
+              </g>
+            </svg>
+          </div>
+          <div class="specimen-footer">
+            <div>
+              <strong>Objective</strong>
+              <p>Intellectually driven botanist &amp; researcher dedicated to precision crop breeding, stress tolerance, and scientific communication.</p>
+            </div>
+            <div class="specimen-meta-row">
+              <span>Darya Khan, Punjab, Pakistan</span>
+              <span>DOB: Dec 18, 2001</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue">
+      <span>Scroll to watch petals drift onto water</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- RESEARCH PROJECTS SECTION: Wave-Animated Visuals in Front of Each Project -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">01 &mdash; CORE RESEARCH INITIATIVES</span>
+        <h2 class="section-title">Field Trials &amp; Molecular Breeding</h2>
+        <p class="section-desc">
+          Bridging field phenotyping, controlled hybridization, and anatomical characterization to safeguard oilseed yields under climate variability.
+        </p>
+      </div>
+
+      <div class="projects-stack">
+
+        <!-- Project 1 -->
+        <article class="project-row reveal">
+          <div class="project-visual-wave wave-delay-1" aria-hidden="true">
+            <div class="wave-badge">PARB 22-05</div>
+            <svg viewBox="0 0 220 180" class="project-svg">
+              <defs>
+                <linearGradient id="podGrad1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#E6B800"/>
+                  <stop offset="100%" stop-color="#2D5A3F"/>
+                </linearGradient>
+              </defs>
+              <path d="M25 145 Q75 45 190 35" stroke="url(#podGrad1)" stroke-width="10" fill="none" stroke-linecap="round"/>
+              <path d="M35 152 Q95 110 195 55" stroke="#1E3F2B" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="6 6"/>
+              <circle cx="75" cy="95" r="8" fill="#F2C94C" stroke="#132A1C" stroke-width="2"/>
+              <circle cx="105" cy="74" r="8" fill="#F2C94C" stroke="#132A1C" stroke-width="2"/>
+              <circle cx="136" cy="58" r="8" fill="#F2C94C" stroke="#132A1C" stroke-width="2"/>
+              <circle cx="166" cy="46" r="7" fill="#F2C94C" stroke="#132A1C" stroke-width="2"/>
+              <text x="24" y="28" fill="#1E3F2B" font-size="11" font-weight="700" font-family="Plus Jakarta Sans">Brassica napus L.</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag-mustard">Sep 2024 &ndash; Mar 2025</span>
+              <span class="tag-green">Volunteer Researcher &bull; PARB Project 22-05</span>
+            </div>
+            <h3>Development of Shattering-Tolerant <em>Brassica napus</em> L. Strains Under Climate Change</h3>
+            <p>
+              Executed experimental field trial layouts, manual emasculation, controlled pollination, and genetic crosses in canola. Evaluated silique morphological and anatomical traits governing dehiscence zone strength to minimize pre-harvest seed shatter losses.
+            </p>
+            <div class="project-highlights">
+              <span>Emasculation &amp; Hybrid Crosses</span>
+              <span>Silique Morphometry</span>
+              <span>Dehiscence Zone Anatomy</span>
+              <span>Discover Plants (2026)</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-row reveal">
+          <div class="project-visual-wave wave-delay-2" aria-hidden="true">
+            <div class="wave-badge">OILSEEDS LAB</div>
+            <svg viewBox="0 0 220 180" class="project-svg">
+              <g transform="translate(110, 90)">
+                <!-- Ray florets -->
+                <g fill="#E6B800">
+                  <ellipse cx="0" cy="-54" rx="9" ry="22"/>
+                  <ellipse cx="0" cy="54" rx="9" ry="22"/>
+                  <ellipse cx="-54" cy="0" rx="22" ry="9"/>
+                  <ellipse cx="54" cy="0" rx="22" ry="9"/>
+                  <ellipse cx="-38" cy="-38" rx="16" ry="9" transform="rotate(45 -38 -38)"/>
+                  <ellipse cx="38" cy="38" rx="16" ry="9" transform="rotate(45 38 38)"/>
+                  <ellipse cx="38" cy="-38" rx="16" ry="9" transform="rotate(-45 38 -38)"/>
+                  <ellipse cx="-38" cy="38" rx="16" ry="9" transform="rotate(-45 -38 38)"/>
+                </g>
+                <!-- Capitulum disk -->
+                <circle cx="0" cy="0" r="30" fill="#132A1C"/>
+                <circle cx="0" cy="0" r="22" fill="none" stroke="#D4A017" stroke-width="2" stroke-dasharray="3 4"/>
+                <circle cx="0" cy="0" r="12" fill="none" stroke="#F2C94C" stroke-width="1.5" stroke-dasharray="2 3"/>
+              </g>
+              <text x="20" y="24" fill="#1E3F2B" font-size="11" font-weight="700" font-family="Plus Jakarta Sans">Helianthus annuus L.</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag-mustard">Sep 2023 &ndash; Jun 2025</span>
+              <span class="tag-green">Oilseeds Research Lab &bull; PBG, UAF</span>
+            </div>
+            <h3>Drought Resilience, Combining Ability &amp; Heterosis in Sunflower (<em>Helianthus annuus</em> L.)</h3>
+            <p>
+              Led two-season field experiments across contrasting moisture regimes. Measured plant height, capitulum diameter, achene yield, and oil content to identify drought-tolerant inbred lines and superior hybrid combinations for dryland cultivation.
+            </p>
+            <div class="project-highlights">
+              <span>Two-Season Drought Screening</span>
+              <span>Heterosis &amp; Combining Ability</span>
+              <span>Best Presentation Award (CCIE-2025)</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-row reveal">
+          <div class="project-visual-wave wave-delay-3" aria-hidden="true">
+            <div class="wave-badge">LAECS-2026</div>
+            <svg viewBox="0 0 220 180" class="project-svg">
+              <!-- Soybean Pod & Climate Curve -->
+              <path d="M25 130 C60 120, 90 60, 130 65 C165 70, 180 40, 200 32" stroke="#D4A017" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <path d="M40 148 C80 148, 125 125, 175 88 C155 132, 105 156, 40 148 Z" fill="#2D5A3F"/>
+              <circle cx="88" cy="138" r="7" fill="#FFE066"/>
+              <circle cx="115" cy="128" r="7" fill="#FFE066"/>
+              <circle cx="140" cy="113" r="6.5" fill="#FFE066"/>
+              <text x="20" y="26" fill="#1E3F2B" font-size="11" font-weight="700" font-family="Plus Jakarta Sans">Glycine max &bull; Climate Yield</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag-mustard">2026</span>
+              <span class="tag-green">Oral Presentation &amp; Review Synthesis</span>
+            </div>
+            <h3>Pod Shattering in Soybean: Drivers of Pre-Harvest &amp; Harvest Yield Loss Under Variable Climates</h3>
+            <p>
+              Synthesized environmental, biomechanical, and genetic drivers of pod dehiscence in soybean under erratic temperature and humidity fluctuations. Presented findings at the 8th World Conference on Life Sciences, Agriculture, Environment &amp; Climate Solutions (LAECS-2026).
+            </p>
+            <div class="project-highlights">
+              <span>Pre-Harvest Loss Modeling</span>
+              <span>Climate Variability</span>
+              <span>LAECS-2026 Oral Delegate</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-row reveal">
+          <div class="project-visual-wave wave-delay-4" aria-hidden="true">
+            <div class="wave-badge">STRESS PHYSIOLOGY</div>
+            <svg viewBox="0 0 220 180" class="project-svg">
+              <!-- Nanoparticle & Root Uptake Diagram -->
+              <line x1="110" y1="28" x2="110" y2="152" stroke="#1E3F2B" stroke-width="4" stroke-linecap="round"/>
+              <path d="M110 65 Q75 82 55 112" stroke="#3B7A54" stroke-width="2.5" fill="none"/>
+              <path d="M110 85 Q148 102 168 132" stroke="#3B7A54" stroke-width="2.5" fill="none"/>
+              <path d="M110 110 Q80 128 66 150" stroke="#3B7A54" stroke-width="2.5" fill="none"/>
+              <!-- Nanoparticle hexagons/nodes -->
+              <circle cx="62" cy="54" r="9" fill="#E6B800" opacity="0.9"/>
+              <circle cx="158" cy="58" r="11" fill="#D4A017" opacity="0.85"/>
+              <circle cx="152" cy="142" r="8" fill="#F2C94C"/>
+              <circle cx="48" cy="134" r="7" fill="#E6B800"/>
+              <text x="20" y="24" fill="#1E3F2B" font-size="11" font-weight="700" font-family="Plus Jakarta Sans">Abiotic &amp; Heavy Metal Stress</text>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag-mustard">2025 &ndash; 2026</span>
+              <span class="tag-green">PLoS One &bull; Frontiers in Plant Science</span>
+            </div>
+            <h3>Genotypic Modulation of Nanoparticle-Induced Tolerance &amp; Cr(VI) Stress in Legumes</h3>
+            <p>
+              Investigated differential seedling responses of chickpea varieties to hexavalent chromium toxicity and reviewed genotypic mechanisms underlying nanoparticle-mediated heavy metal stress mitigation across crop species.
+            </p>
+            <div class="project-highlights">
+              <span>Chickpea Cr(VI) Screening</span>
+              <span>Nanoparticle Stress Mitigation</span>
+              <span>Q1 Peer-Reviewed Publications</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS & EXTENSION BOOKLETS SECTION -->
+  <section id="publications" class="section publications-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">02 &mdash; SCHOLARLY OUTPUT</span>
+        <h2 class="section-title">Publications, Booklets &amp; Abstracts</h2>
+        <p class="section-desc">
+          Peer-reviewed research articles, farmer-focused bilingual cultivation booklets, and international conference proceedings.
+        </p>
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="filter-bar reveal" role="tablist" aria-label="Filter publications">
+        <button class="filter-btn active" data-filter="all">All Works (14)</button>
+        <button class="filter-btn" data-filter="journal">Journal Articles (7)</button>
+        <button class="filter-btn" data-filter="booklet">Extension Booklets (2)</button>
+        <button class="filter-btn" data-filter="abstract">Conference Abstracts (5)</button>
+      </div>
+
+      <div class="pub-list" id="pub-list">
+
+        <!-- Journal Articles -->
+        <div class="pub-item reveal" data-category="journal">
+          <div class="pub-year">2026</div>
+          <div class="pub-content">
+            <span class="pub-type">Journal Article &bull; Discover Plants</span>
+            <h4>Molecular and anatomical insights in <em>Brassica napus</em> L., for seed shattering pathways and breeding prospects for shatter resistance</h4>
+            <p class="pub-authors">Amjad, N., Ul Hassan, W., Zia, M. A., <strong>Chouhdary, L.</strong>, Razzaq, H., &amp; Asad Ullah, M. (2026). <em>Discover Plants</em>, 3(1), 134.</p>
+          </div>
+        </div>
+
+        <div class="pub-item reveal" data-category="journal">
+          <div class="pub-year">2026</div>
+          <div class="pub-content">
+            <span class="pub-type">Journal Article &bull; PLoS One</span>
+            <h4>Differential seedling responses of chickpea varieties to hexavalent chromium (VI) stress under controlled conditions</h4>
+            <p class="pub-authors">Hammad, M., Rani, A. K., <strong>Chouhdary, L.</strong>, Kabir, M., Rios-Escalante, P. R. D. l., &amp; Aslam, M. (2026). <em>PLoS One</em>, 21(1), e0341546.</p>
+          </div>
+          <a href="https://doi.org/10.1371/journal.pone.0341546" target="_blank" rel="noopener" class="pub-doi">DOI &nearr;</a>
+        </div>
+
+        <div class="pub-item reveal" data-category="journal">
+          <div class="pub-year">2026</div>
+          <div class="pub-content">
+            <span class="pub-type">Review Article &bull; Frontiers in Plant Science</span>
+            <h4>Genotypic modulation of nanoparticles-induced tolerance in heavy metals-stressed crops: a literature review</h4>
+            <p class="pub-authors">Hammad, M., Riaz, A., <strong>Chouhdary, L.</strong>, Kabir, M., &amp; Rios-Escalante, P. R. D. l. (2026). <em>Frontiers in Plant Science</em>, 16, 1687399.</p>
+          </div>
+          <a href="https://doi.org/10.3389/fpls.2025.1687399" target="_blank" rel="noopener" class="pub-doi">DOI &nearr;</a>
+        </div>
+
+        <div class="pub-item reveal" data-category="journal">
+          <div class="pub-year">Accepted</div>
+          <div class="pub-content">
+            <span class="pub-type">Journal Article &bull; Integrative Plant Biotechnology</span>
+            <h4>Genetics of seed yield attributes and oil contents in <em>Brassica rapa</em> L.</h4>
+            <p class="pub-authors">Humera, R., <strong>Chouhdary, L.</strong>, Hassan, W. U., Zia, M. A., Amjad, &amp; Kanwal, S. <em>Integrative Plant Biotechnology</em>.</p>
+          </div>
+        </div>
+
+        <div class="pub-item reveal" data-category="journal">
+          <div class="pub-year">2025</div>
+          <div class="pub-content">
+            <span class="pub-type">First Author Review &bull; Trends in Biotechnology and Plant Sciences</span>
+            <h4>A comprehensive review on understanding drought resilience mechanisms in sunflower (<em>Helianthus annuus</em> L.)</h4>
+            <p class="pub-authors"><strong>Chouhdary, L.</strong> (2025). <em>Trends in Biotechnology and Plant Sciences</em>, 3(3), 89&ndash;107.</p>
+          </div>
+          <a href="https://doi.org/10.62460/TBPS/2025.094" target="_blank" rel="noopener" class="pub-doi">DOI &nearr;</a>
+        </div>
+
+        <div class="pub-item reveal" data-category="journal">
+          <div class="pub-year">2025</div>
+          <div class="pub-content">
+            <span class="pub-type">Journal Article &bull; Planta Animalia</span>
+            <h4>Combining ability and heterosis analysis in sunflower (<em>Helianthus annuus</em> L.) hybrids for achene yield and oil content</h4>
+            <p class="pub-authors">Amjad, I., Razzaq, H., Zia, M. A., Hassan, W. U., <strong>Chouhdary, L.</strong>, Noor, Z., &amp; Khalid, M. N. (2025). <em>Planta Animalia</em>, 4(6), 597&ndash;602.</p>
+          </div>
+          <a href="https://doi.org/10.71454/PA.004.06.0352" target="_blank" rel="noopener" class="pub-doi">DOI &nearr;</a>
+        </div>
+
+        <div class="pub-item reveal" data-category="journal">
+          <div class="pub-year">2025</div>
+          <div class="pub-content">
+            <span class="pub-type">Review Article &bull; Agrobiological Records</span>
+            <h4>Wheat blast: A looming global threat &ndash; the urgency for proactive research and integrated management strategies</h4>
+            <p class="pub-authors">Ullah, S., Ahmad, M., Shahzad, A., Khan, A., &amp; <strong>Chouhdary, L.</strong> (2025). <em>Agrobiological Records</em>, 21, 51&ndash;66.</p>
+          </div>
+          <a href="https://doi.org/10.47278/journal.abr/2025.033" target="_blank" rel="noopener" class="pub-doi">DOI &nearr;</a>
+        </div>
+
+        <!-- Extension Booklets -->
+        <div class="pub-item reveal" data-category="booklet">
+          <div class="pub-year">2025</div>
+          <div class="pub-content">
+            <span class="pub-type">Extension Booklet (Urdu &amp; English) &bull; Pak TM Printers</span>
+            <h4>High-Yield Canola Cultivation Practices</h4>
+            <p class="pub-authors">Razzaq, H., Khalid, M. N., Hassan, W., Amjad, N., Zia, M. A., &amp; <strong>Chouhdary, L.</strong> (2025). ISBN: 978-969-7951-09-3.</p>
+          </div>
+        </div>
+
+        <div class="pub-item reveal" data-category="booklet">
+          <div class="pub-year">2025</div>
+          <div class="pub-content">
+            <span class="pub-type">Extension Booklet &bull; Oilseeds Research Lab, UAF</span>
+            <h4>Production Technology for Better Sunflower Yield</h4>
+            <p class="pub-authors">Razzaq, H., Hassan, W. U., Saddiqa, A., Zia, M. A., <strong>Chouhdary, L.</strong>, et al. (2025). Dept. of PBG, UAF. ISBN: 978-627-7823-146.</p>
+          </div>
+        </div>
+
+        <!-- Conference Abstracts -->
+        <div class="pub-item reveal" data-category="abstract">
+          <div class="pub-year">2026</div>
+          <div class="pub-content">
+            <span class="pub-type">Oral Presentation &amp; Abstract &bull; LAECS-2026</span>
+            <h4>Pod Shattering in Soybean: Drivers of Pre-Harvest and Harvest Yield Loss under Variable Climates</h4>
+            <p class="pub-authors"><strong>Chouhdary, L.</strong>, Sattar, S., Akhtar, G., Kousar, Q., Sadiqa, A., Saleem, N., Aslam, M., &amp; Razzaq, H. (2026). 8th World Conference on Life Sciences, Agriculture, Environment &amp; Climate Solutions, p. 591. ISBN: 978-81-989380-0-8.</p>
+          </div>
+        </div>
+
+        <div class="pub-item reveal" data-category="abstract">
+          <div class="pub-year">2025</div>
+          <div class="pub-content">
+            <span class="pub-type">Best Presentation Award &bull; CCIE-2025 (Kathmandu, Nepal)</span>
+            <h4>Dry Soils and Strong Roots: Analyzing the Mechanism of Drought Resilience in Sunflower (<em>Helianthus annuus</em> L.)</h4>
+            <p class="pub-authors"><strong>Chouhdary, L.</strong>, Akhtar, G., Hammad, M., Amjad, N., Zia, A., Ul-Hassan, W., &amp; Mustafa, S. (2025). World Congress on Climate Change and Its Effects. ISBN: 978-81-989380-4-6.</p>
+          </div>
+        </div>
+
+        <div class="pub-item reveal" data-category="abstract">
+          <div class="pub-year">2025</div>
+          <div class="pub-content">
+            <span class="pub-type">Conference Abstract &bull; Faisalabad, Pakistan</span>
+            <h4>Embracing a digital framework of uplifting cooperatives through cognitive development, constructing systems and technology integration</h4>
+            <p class="pub-authors"><strong>Chouhdary, L.</strong>, Sattar, S., Amir, S. M., Zahra, R., Faseeh, M. A., &amp; Mujtaba, M. (2025). Int. Conference on Cooperatives: Sustainable Agricultural &amp; Rural Development, p. 22. ISBN: 978-627-7823-13-9.</p>
+          </div>
+        </div>
+
+        <div class="pub-item reveal" data-category="abstract">
+          <div class="pub-year">2024</div>
+          <div class="pub-content">
+            <span class="pub-type">Conference Abstract &bull; ICLS-2024 (Bhakkar)</span>
+            <h4>Assessment of Resistance to Water Stress in Sunflower (<em>Helianthus annuus</em> L.) Inbred Lines: Implications for Breeding Programs in Dry Land Conditions</h4>
+            <p class="pub-authors"><strong>Chouhdary, L.</strong> (2024). International Conference on Life Sciences, Thal University Bhakkar.</p>
+          </div>
+        </div>
+
+        <div class="pub-item reveal" data-category="abstract">
+          <div class="pub-year">2023</div>
+          <div class="pub-content">
+            <span class="pub-type">Conference Abstract &bull; ICST-23 (Bhakkar)</span>
+            <h4>Epigenetics, A Savior of Plants Against Abiotic Stress</h4>
+            <p class="pub-authors"><strong>Chouhdary, L.</strong>, &amp; Kabir, M. (2023). International Conference on Science &amp; Technology, Bhakkar.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ACADEMIC & PROFESSIONAL TIMELINE SECTION -->
+  <section id="timeline" class="section timeline-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">03 &mdash; ACADEMIC &amp; TEACHING PATHWAY</span>
+        <h2 class="section-title">Education &amp; Experience</h2>
+      </div>
+
+      <div class="dual-column">
+        <!-- Education -->
+        <div class="timeline-col reveal">
+          <h3 class="col-heading">Academic Qualifications</h3>
+          <div class="timeline-track">
+
+            <div class="tl-node">
+              <span class="tl-date">Sep 2025</span>
+              <h4>MPhil in Botany</h4>
+              <p class="tl-inst">University of Agriculture, Faisalabad</p>
+              <span class="tl-score">CGPA 3.83 / 4.00 (652/800)</span>
+            </div>
+
+            <div class="tl-node">
+              <span class="tl-date">Jul 2025</span>
+              <h4>Bachelor of Education (B.Ed.)</h4>
+              <p class="tl-inst">University of Agriculture, Faisalabad</p>
+              <span class="tl-score">CGPA 3.59 / 4.00 (846/1140)</span>
+            </div>
+
+            <div class="tl-node">
+              <span class="tl-date">Jul 2023</span>
+              <h4>BS in Botany</h4>
+              <p class="tl-inst">University of Sargodha (Ex Sub-Campus Bhakkar)</p>
+              <span class="tl-score">CGPA 3.75 / 4.00 (3157/4100)</span>
+            </div>
+
+            <div class="tl-node">
+              <span class="tl-date">2017 &ndash; 2019</span>
+              <h4>H.S.S.C. (Pre-Medical) &amp; S.S.C. (Science)</h4>
+              <p class="tl-inst">BISE Sargodha</p>
+              <span class="tl-score">Grade A+ (895/1100 &amp; 996/1100)</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Experience -->
+        <div class="timeline-col reveal">
+          <h3 class="col-heading">Research &amp; Teaching Roles</h3>
+          <div class="timeline-track">
+
+            <div class="tl-node">
+              <span class="tl-date">Current</span>
+              <h4>Assistant Biology Teacher</h4>
+              <p class="tl-inst">Nawaz Sharif School of Eminence (Boys Campus), Darya Khan, Bhakkar</p>
+              <p class="tl-note">Delivering inquiry-driven biology instruction and academic mentorship.</p>
+            </div>
+
+            <div class="tl-node">
+              <span class="tl-date">Sep 2024 &ndash; Mar 2025</span>
+              <h4>Volunteer Researcher (PARB Project 22-05)</h4>
+              <p class="tl-inst">University of Agriculture, Faisalabad</p>
+              <p class="tl-note">Genetic crosses, emasculation, pollination, and shattering trait evaluation in <em>Brassica napus</em> L.</p>
+            </div>
+
+            <div class="tl-node">
+              <span class="tl-date">Sep 2023 &ndash; Jun 2025</span>
+              <h4>Volunteer Researcher (Oilseeds Research Lab)</h4>
+              <p class="tl-inst">Dept. of Plant Breeding &amp; Genetics, UAF</p>
+              <p class="tl-note">Two-season drought screening, plot management, and phenotypic data analysis in <em>Helianthus annuus</em> L.</p>
+            </div>
+
+            <div class="tl-node">
+              <span class="tl-date">Apr 2017 &ndash; Aug 2023</span>
+              <h4>Secondary School Biology Teacher (SS Biology)</h4>
+              <p class="tl-inst">Superior Education School System, Darya Khan, Bhakkar</p>
+              <p class="tl-note">Six years of foundational biology teaching and laboratory guidance.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS & LABORATORY COMPETENCIES -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">04 &mdash; TECHNICAL TOOLKIT</span>
+        <h2 class="section-title">Field, Molecular &amp; Analytical Expertise</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <div class="skill-icon">01</div>
+          <h3>Field &amp; Breeding Operations</h3>
+          <ul class="skill-tags">
+            <li>Field Experimental Layout</li>
+            <li>Emasculation &amp; Pollination</li>
+            <li>Genetic Crossing &amp; Breeding</li>
+            <li>Single Plant Selection</li>
+            <li>Crop &amp; Moisture Regime Management</li>
+            <li>Phenotypic Data Recording</li>
+            <li>Scientific Manuscript Writing</li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">02</div>
+          <h3>Molecular &amp; Wet-Lab Techniques</h3>
+          <ul class="skill-tags">
+            <li>Plant DNA Extraction</li>
+            <li>PCR Amplification</li>
+            <li>Gel Electrophoresis</li>
+            <li>Nanodrop DNA Quantification</li>
+            <li>Marker-Assisted Selection (MAS)</li>
+            <li>Primer Designing</li>
+            <li>Plant Anatomy &amp; Cytogenetics</li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">03</div>
+          <h3>Biostatistics &amp; Scientific Computing</h3>
+          <ul class="skill-tags">
+            <li>R &amp; RStudio</li>
+            <li>Python (Data Analytics)</li>
+            <li>GitHub</li>
+            <li>GraphPad Prism</li>
+            <li>XLSTAT &amp; OriginPro</li>
+            <li>LaTeX &amp; Overleaf</li>
+            <li>EndNote &amp; Mendeley</li>
+            <li>MS Office &amp; Canva</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HONORS, MEMBERSHIPS & TRAINING -->
+  <section id="honors" class="section honors-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">05 &mdash; RECOGNITION &amp; AFFILIATIONS</span>
+        <h2 class="section-title">Awards, Societies &amp; Certifications</h2>
+      </div>
+
+      <div class="honors-grid">
+        <!-- Awards -->
+        <div class="honor-box reveal">
+          <h3>Honors &amp; Scholarships</h3>
+          <div class="honor-entry">
+            <span class="honor-badge">Sep 2025</span>
+            <div>
+              <strong>Best Presentation Award &mdash; CCIE-2025</strong>
+              <p>World Congress on Climate Change and Its Effects, Kathmandu, Nepal (Sunflower Drought Resilience).</p>
+            </div>
+          </div>
+          <div class="honor-entry">
+            <span class="honor-badge">Jun 2025</span>
+            <div>
+              <strong>HEC Coursera Scholarship</strong>
+              <p>Awarded by the Higher Education Commission of Pakistan for 6 months of specialized global coursework.</p>
+            </div>
+          </div>
+          <div class="honor-entry">
+            <span class="honor-badge">Dec 2024</span>
+            <div>
+              <strong>Punjab Educational Endowment Fund (PEEF) Merit Scholarship</strong>
+              <p>Awarded by the Government of Punjab for outstanding BS Botany performance during MPhil studies at UAF.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Societies & Training -->
+        <div class="honor-box reveal">
+          <h3>Scientific Societies &amp; Workshops Organized</h3>
+          <div class="honor-entry">
+            <span class="honor-badge">2025&ndash;26</span>
+            <div>
+              <strong>American Society for Microbiology (ASM)</strong>
+              <p>Member &bull; ID: 200527151</p>
+            </div>
+          </div>
+          <div class="honor-entry">
+            <span class="honor-badge">2025&ndash;26</span>
+            <div>
+              <strong>Royal Microscopical Society (RMS)</strong>
+              <p>Member &bull; ID: RMS15445</p>
+            </div>
+          </div>
+          <div class="honor-entry">
+            <span class="honor-badge">2023&ndash;25</span>
+            <div>
+              <strong>The Botanical Society, UAF &amp; Hands-on Training Organizer</strong>
+              <p>Organized <em>Emasculation, Pollination &amp; Oil Extraction Methods in Brassica napus L.</em> and <em>Flora Taxa Drive</em> at UAF.</p>
+            </div>
+          </div>
+          <div class="cert-summary">
+            <strong>30+ Verified Certifications:</strong> Johns Hopkins (Genomic Technologies, Data Science), Tel Aviv University (Plant Biology), McMaster (DNA Decoded), UC Irvine (IELTS Mastery), UAF PTSDC (Seed Testing), and Multiomics Biostatistics Bootcamp.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & REFERENCES SECTION (Resting gracefully above the floating water plane) -->
+  <footer id="contact" class="section contact-section">
+    <div class="container">
+      <div class="contact-card reveal">
+        <div class="contact-top">
+          <div>
+            <span class="section-kicker light">06 &mdash; CONNECT &amp; COLLABORATE</span>
+            <h2>Open to PhD Opportunities, Research Collaborations &amp; Academic Consulting</h2>
+            <p>Based in Darya Khan, District Bhakkar, Punjab, Pakistan.</p>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:laraibchbot@gmail.com" class="contact-pill" id="copy-email" data-copy="laraibchbot@gmail.com">
+              <span>laraibchbot@gmail.com</span>
+              <small>Click to email / copy</small>
+            </a>
+            <a href="tel:+923188942100" class="contact-pill">
+              <span>+92 318 8942100</span>
+              <small>Direct Cell / WhatsApp</small>
+            </a>
+            <a href="https://www.linkedin.com/in/laraib-chouhdary-836273362/" target="_blank" rel="noopener" class="contact-pill highlight-pill">
+              <span>LinkedIn Profile &nearr;</span>
+              <small>linkedin.com/in/laraib-chouhdary-836273362</small>
+            </a>
+          </div>
+        </div>
+
+        <!-- Collapsible Academic References -->
+        <div class="references-wrap">
+          <button class="ref-toggle" id="ref-toggle" aria-expanded="false">
+            <span>Academic References (University of Agriculture, Faisalabad)</span>
+            <span class="ref-arrow">+</span>
+          </button>
+          <div class="ref-grid" id="ref-grid" hidden>
+            <div class="ref-item">
+              <strong>Dr. Humera Razzaq</strong>
+              <span>Assistant Professor, Dept. of Plant Breeding &amp; Genetics, UAF (MPhil Supervisor)</span>
+              <small>humera.razzaq@uaf.edu.pk &bull; +92 332 6683378</small>
+            </div>
+            <div class="ref-item">
+              <strong>Dr. Huma Saleem</strong>
+              <span>Assistant Professor, Dept. of Plant Breeding &amp; Genetics, UAF</span>
+              <small>dr.hsaleem@uaf.edu.pk &bull; +92 333 6587027</small>
+            </div>
+            <div class="ref-item">
+              <strong>Dr. Muhammad Shahbaz</strong>
+              <span>Associate Professor, Dept. of Botany, UAF</span>
+              <small>shahbazmuaf@uaf.edu.pk</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 Laraib Chouhdary &bull; MPhil Botany</span>
+          <span>Inspired by <em>Brassica napus</em> L. &amp; Rippling Indus Waters</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
